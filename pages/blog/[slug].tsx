@@ -41,6 +41,7 @@ export default function BlogPost({ post }: BlogPageProps) {
       <Head>
         <title>{post.title} | HairSystemFinder</title>
         <meta name="description" content={post.description} />
+        <link rel="canonical" href={`https://hairsystemfinder.com/blog/${post.slug}`} />
       </Head>
 
       <div className="bg-[#1a2332] text-white" style={{ minHeight: 'auto' }}>

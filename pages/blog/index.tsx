@@ -20,6 +20,7 @@ export default function BlogIndex() {
       <Head>
         <title>Hair System Guides by City | HairSystemFinder</title>
         <meta name="description" content="City-by-city guides to finding the best hair system salons. Pricing, tips, and specialist directories." />
+        <link rel="canonical" href="https://hairsystemfinder.com/blog" />
       </Head>
 
       <div className="bg-[#1a2332] text-white" style={{ minHeight: 'auto' }}>

@@ -58,6 +58,7 @@ export default function SalonPage({ salon }: SalonPageProps) {
       <Head>
         <title>{salon.name} - Hair System Specialist in {salon.city_display} | HairSystemFinder</title>
         <meta name="description" content={`${salon.name} in ${salon.city_display}. Hair system specialist — services, pricing, and contact info.`} />
+        <link rel="canonical" href={`https://hairsystemfinder.com/salons/${salon.city}/${salon.slug}`} />
       </Head>
 
       <div className="bg-[#1a2332] text-white">

@@ -51,6 +51,7 @@ export default function CityPage({ city, cityDisplay, salons }: CityPageProps) {
       <Head>
         <title>Hair System Salons in {cityDisplay} | HairSystemFinder</title>
         <meta name="description" content={`Find hair system specialists in ${cityDisplay}. Browse vetted salons with ratings and contact info.`} />
+        <link rel="canonical" href={`https://hairsystemfinder.com/salons/${city}`} />
       </Head>
 
       <div className="bg-[#1a2332] text-white">
