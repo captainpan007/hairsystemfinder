@@ -1402,5 +1402,32 @@
     "google_reviews_count": 272,
     "description": "",
     "created_at": "2026-03-13"
+  },
+  {
+    "id": "jpoethebarber-jacksonville-beach",
+    "name": "JPOETHEBARBER",
+    "slug": "jpoethebarber",
+    "city": "jacksonville-beach",
+    "city_display": "Jacksonville Beach",
+    "state": "FL",
+    "address": "Inside KCuts Jax Beach, 754 3rd St S, Jacksonville Beach, FL 32250",
+    "lat": 30.2811266,
+    "lng": -81.3907524,
+    "phone": "+1 765-430-3677",
+    "website": "https://www.instagram.com/jpoethebarber/",
+    "booking_url": "https://booksy.com/en-us/884060_jpoethebarber_barber-shop_15698_jacksonville-beach",
+    "hours": "Monday: Closed, Tuesday: Closed, Wednesday: 11:00 AM – 5:00 PM, Thursday: 11:00 AM – 5:00 PM, Friday: 11:00 AM – 5:00 PM, Saturday: 11:00 AM – 5:00 PM, Sunday: 11:00 AM – 5:00 PM",
+    "price_range": "$200+",
+    "services": ["full-attach", "cut-in", "maintenance"],
+    "accepts_outside_systems": true,
+    "system_types": [],
+    "private_room": false,
+    "claimed": false,
+    "verified": true,
+    "google_place_id": "",
+    "google_rating": 0,
+    "google_reviews_count": 0,
+    "description": "Jeremy Poe (JPOETHEBARBER) is an independent licensed Florida barber (BB8912568) with 13+ years in men's grooming. He personally wears a hair system and works inside KCuts Jax Beach. Services include consultations ($25), custom installations (new client $450, returning $300), reinstallation ($120), maintenance cuts ($70), and precision cutting and blending. Clients purchase their own hair system before installation. Booksy rating: 5.0 from 255 reviews.",
+    "created_at": "2026-12-21"
   }
 ]

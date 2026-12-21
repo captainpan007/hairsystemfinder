@@ -9,12 +9,14 @@ const POPULAR_CITIES = [
   { name: 'Houston', slug: 'houston' },
   { name: 'Dallas', slug: 'dallas' },
   { name: 'Chicago', slug: 'chicago' },
+  { name: 'Jacksonville Beach', slug: 'jacksonville-beach' },
 ];
 
 const CITY_ALIASES: Record<string, string> = {
   'nyc': 'new-york',
   'ny': 'new-york',
   'la': 'los-angeles',
+  'jax-beach': 'jacksonville-beach',
 };
 
 export default function Home() {
@@ -52,7 +54,7 @@ export default function Home() {
             Find Your Studio
           </h1>
           <p className="text-lg text-gray-300 mb-8 text-center">
-            52 vetted specialists. Wearers only.
+            53 vetted specialists. Wearers only.
           </p>
 
           {/* Search */}
